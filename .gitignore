@@ -1,0 +1,20 @@
+# Data olahan (dibuat ulang oleh notebook 01; data asli di data/ ikut di-commit)
+data/processed/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.tmp
+~$*
